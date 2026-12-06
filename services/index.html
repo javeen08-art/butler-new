@@ -306,57 +306,25 @@
           <input type="hidden" name="_subject" value="New services inquiry">
           <input type="hidden" name="_captcha" value="false">
           <input class="sv-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          
+                <fieldset class="form-group">
+              <legend class="form-group__title">Contact Information</legend>
+              <div class="form-row">
+                <label>Name<input type="text" name="name" required autocomplete="name"></label>
+                <label>Phone Number<input type="tel" name="phone" required autocomplete="tel"></label>
+                <label>Email<input type="email" name="email" required autocomplete="email"></label>
+              </div>
+            </fieldset>
 
-          <fieldset class="form-group">
-            <legend class="form-group__title">About you</legend>
-            <div class="form-row">
-              <label>Full name<input type="text" name="name" autocomplete="name" required></label>
-              <label>Email address<input type="email" name="email" autocomplete="email" required></label>
-              <label>Phone number<input type="tel" name="phone" autocomplete="tel"></label>
-            </div>
-          </fieldset>
+            <fieldset class="form-group">
+              <legend class="form-group__title">Event Details</legend>
+              <div class="form-row">
+                <label>Event Date<input type="date" name="event_date" required></label>
+                <label>Location / Venue<input type="text" name="venue" required></label>
+                <label>Type Of Event<input type="text" placeholder="e.g. Wedding, Birthday" required></label>
+                <label>Estimated Guest Count<input type="number" name="guests" min="1" required></label>
+              </div>
 
-          <fieldset class="form-group">
-            <legend class="form-group__title">Your event</legend>
-            <div class="form-row">
-              <label>Event type<input type="text" name="event_type" placeholder="Wedding, birthday, corporate" required></label>
-              <label>Event date<input type="date" name="event_date" required></label>
-              <label>Event location<input type="text" name="event_location" required></label>
-            </div>
-          </fieldset>
-
-          <fieldset class="form-group">
-            <legend class="form-group__title">Your service</legend>
-            <div class="form-row">
-              <label>Service interested in
-                <select id="f-service" name="service" required>
-                  <option value="" disabled selected>Select a service</option>
-                  <option>Portrait Booth</option>
-                  <option>Video Guestbook</option>
-                  <option>Both</option>
-                </select>
-              </label>
-              <label>Preferred package duration
-                <select name="duration" required>
-                  <option value="" disabled selected>Select a duration</option>
-                  <option>2 Hours</option>
-                  <option>3 Hours</option>
-                  <option>4 Hours</option>
-                </select>
-              </label>
-              <label id="prints-field">Unlimited prints add-on (Portrait Booth only)
-                <select id="f-prints" name="prints_addon">
-                  <option>No</option>
-                  <option>Yes</option>
-                </select>
-              </label>
-            </div>
-          </fieldset>
-
-          <fieldset class="form-group">
-            <legend class="form-group__title">Anything else</legend>
-            <label>Additional event details<textarea name="details"></textarea></label>
-          </fieldset>
 
           <button class="btn" type="submit">Send inquiry</button>
         </form>
