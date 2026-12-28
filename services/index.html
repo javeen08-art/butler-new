@@ -181,8 +181,8 @@
     <section class="page-header">
       <div class="container">
         <p class="h-eyebrow">Services &amp; Packages</p>
-        <h1 class="h-display h-1">Two ways to remember your <em>event.</em></h1>
-        <p class="lede">Choose a photographer-led Portrait Booth, a Video Guestbook, or both. Each comes in three lengths, so you can compare and book with confidence.</p>
+        <h1 class="h-display h-1">Three ways to remember your <em>event.</em></h1>
+        <p class="lede">Choose a photographer-led Portrait Booth, a Video Guestbook, a Kiosk Photo Booth, or all. Each comes in three lengths, so you can compare and book with confidence.</p>
       </div>
     </section>
 
@@ -303,12 +303,66 @@
       </div>
     </section>
 
+    <section class="section section--ink" id="kiosk">
+      <div class="container">
+        <div class="sv-intro fade-in">
+          <div class="sv-copy">
+            <p class="h-eyebrow">Kiosk Photo Booth</p>
+            <h2 class="sv-head">Some memories deserve more than a photograph.</h2>
+            <p></p>
+            <p>Our interactive Kiosk Photo Booth offers a modern, self-service photography expiernce that allows your guests to capture memprable mmoments at their own pace.</p>
+            <p>With a simple touch of the screen, guests can take their own photos and instantly download their digital images directly to their phones using a QR code. With our optional printing add-on, guests can also receive instant physical keepsakes</p>
+            <p>After your event, you&rsquo;ll receive a collection of these special recordings to watch, share, and treasure for years to come.</p>
+            <p>Perfect for weddings, birthdays, corporate events, private celebrations, and special occasions.</p>
+          </div>
+          <div>
+            <h3 class="sv-sub">What&rsquo;s included</h3>
+            <p class="sv-note">Every Kiosk Photo Booth includes:</p>
+            <ul class="sv-list">
+              <li>Premium interactive Kiosk Photo Booth</li>
+              <li>Dedicated on-site attendant</li>
+              <li>User-friendly touchscreen experience</li>
+              <li>Unlimited digital photos</li>
+              <li>Instant digital photo sharing via QR code</li>
+              <li>Digital photo gallery</li>
+              <li>Set-up and tear down</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sv-pricing fade-in" style="margin-top: clamp(64px, 9vw, 120px);">
+          <h3 class="sv-sub">How it works</h3>
+          <ol class="sv-steps">
+            <li><h3>Walk up</h3><p>Guests approach our interactive Kiosk Photo Booth.</p></li>
+            <li><h3>Tap &amp; Capture</h3><p>With a simple touch of the screen, guests can pose and capture their own photographs.</p></li>
+            <li><h3>Scan & share</h3><p>Guests scan a QR code to instantly download their own photographs.</p></li>
+          </ol>
+        </div>
+
+        <div class="sv-pricing fade-in">
+          <h3 class="sv-sub">Kiosk Photo Booth packages</h3>
+          <p class="sv-note">Enjoy the same experience and features across all three package durations.</p>
+          <div class="price-list">
+            <!-- Replace [TBC] with the final price when confirmed -->
+            <div class="price-row"><p class="price-row__label">Package 1</p><p class="price-row__hours"></p><p class="price-row__price">2 Hours</p></div>
+            <div class="price-row"><p class="price-row__label">Package 2</p><p class="price-row__hours"></p><p class="price-row__price">3 Hours</p></div>
+            <div class="price-row"><p class="price-row__label">Package 3</p><p class="price-row__hours"></p><p class="price-row__price">4 Hours</p></div>
+          </div>
+          <p class="sv-attendant">A dedicated attendant will be present throughout your booked service to assist guests and ensure a seamless experience.</p>
+        </div>
+        <div class="addon-row">
+              <h4>Optional Add-on</h4><strong>Unlimited 4x6 photo prints</strong>
+              <p>Give your guests a physical keepsake with unlimited instant 4x6 photo prints througout your booked service.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- 7. FINAL BOOKING / CONTACT -->
     <section class="section" id="inquire">
       <div class="container fade-in">
         <p class="h-eyebrow">Inquire</p>
         <h2 class="sv-head" style="max-width: 16ch;">Let&rsquo;s Make Your Event Unforgettable.</h2>
-        <p class="sv-form-intro">Whether you&rsquo;re looking for professional portraits, heartfelt video messages, or both experiences, we&rsquo;re here to help you capture memories that last.</p>
+        <p class="sv-form-intro">Whether you&rsquo;re looking for studio-quality portraits, heartfelt video messages, or an interactive photo booth experience, we're here to help you capture meaningful memories that last.</p>
 
         <!-- Match the action, _next and hidden fields to the form on your Contact page -->
         <form class="butlers-form" id="inquiry-form" action="https://formsubmit.co/info@butlersbooth.ca" method="POST">
@@ -334,10 +388,12 @@
                 <label>Estimated Guest Count<input type="number" name="guests" min="1" required></label>
               </div>
                 <div class="form-checkbox">
+              <!-----
                 <label class="checkbox">
                   <input type="checkbox" name="prints_needed" value="Yes">
                   <span>Prints Needed? <em></em></span>
                 </label>
+              -->
                 <!-- <div class="form-checkbox__sub">
                   <label class="checkbox-inline"><input type="checkbox" name="print_size_4x6" value="4×6"> 4×6</label>
                 </div>
@@ -353,7 +409,8 @@
                   <option value="" disabled selected>Select a service</option>
                   <option>Portrait Booth</option>
                   <option>Video Guestbook</option>
-                  <option>Both</option>
+                  <option>Kiosk Photo Booth</option>
+                  <option>Guestbook & Photobooth</option>
                 </select>
               </label>
               <label>Preferred package duration
