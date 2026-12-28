@@ -678,7 +678,7 @@ body[data-gallery-open="true"] { overflow: hidden; }
   font-family: var(--font-display);
   font-style: italic;
   font-size: 18px;
-  line-height: 1.4;
+  line-height: 1.4; 
   max-width: 30ch;
   opacity: 0.7;
   margin: 0 0 28px;
